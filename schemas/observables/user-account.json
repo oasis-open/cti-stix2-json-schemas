@@ -153,8 +153,8 @@
       "type": "string",
       "enum": [
         "unix",
-        "windows local",
-        "windows domain",
+        "windows-local",
+        "windows-domain",
         "ldap",
         "tacacs",
         "radius",
@@ -162,8 +162,7 @@
         "openid",
         "facebook",
         "skype",
-        "twitter",
-        "kavi"
+        "twitter"
       ]
     }
   }
