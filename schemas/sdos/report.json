@@ -66,6 +66,7 @@
         "campaign",
         "identity",
         "indicator",
+        "intrusion-set",
         "malware",
         "observed-data",
         "threat-actor",
