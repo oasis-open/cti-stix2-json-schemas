@@ -23,7 +23,7 @@
         },
         "key": {
           "type": "string",
-          "not": {"pattern": "^HKLM|HKCC|HKCR|HKCU|HKU|hklm|hkcc|hkcr|hkcu|hku"},
+          "not": {"pattern": "^([Hh][Kk][Ll][Mm]|[Hh][Kk][Cc][Cc]|[Hh][Kk][Cc][Rr]|[Hh][Kk][Cc][Uu]|[Hh][Kk][Uu])(\\\\|$)"},
           "description": "Specifies the full registry key including the hive."
         },
         "values": {
@@ -51,7 +51,7 @@
   "anyOf": [
     { "required": ["key"] },
     { "required": ["values"] },
-    { "required": ["modified"] },
+    { "required": ["modified_time"] },
     { "required": ["creator_user_ref"] },
     { "required": ["number_of_subkeys"] }
   ],
